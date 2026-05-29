@@ -1,0 +1,2 @@
+# codewars-solutions
+Kata solutions
